@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case Converter – UPPER lower Title &amp; Sentence Case</title>
+<meta name="description" content="Convert text to UPPERCASE, lowercase, Title Case or Sentence Case instantly. Keeps punctuation and layout. Free online case converter, no sign-up.">
+<link rel="canonical" href="https://caselabnow.com/">
+<meta property="og:title" content="Case Converter – UPPER lower Title &amp; Sentence Case">
+<meta property="og:description" content="Change text to UPPERCASE, lowercase, Title Case or Sentence Case in one click.">
+<meta property="og:url" content="https://caselabnow.com">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="caselabnow">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<link rel="stylesheet" href="css/style.css?v=a230d420">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "caselabnow Case Converter",
+  "url": "https://caselabnow.com",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Free online case converter for UPPERCASE, lowercase, Title Case and Sentence Case, preserving punctuation and layout."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does the case converter do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It changes the capitalization of any text — UPPERCASE, lowercase, Title Case or Sentence Case — while leaving your punctuation, spacing and line breaks exactly as they were."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which case styles can I convert to?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Four: UPPERCASE, lowercase, Title Case (every major word capitalized) and Sentence case (only the first word of each sentence)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will it keep my line breaks and punctuation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Only the letter casing changes. Commas, punctuation, paragraph breaks and the original layout are preserved, so the converted text can be pasted straight back into your document."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the case converter free and private?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is completely free with no sign-up, and all conversion happens inside your browser — the text you paste is never uploaded or stored."
+      }
+    }
+  ]
+}
+</script>
+  <!-- cms:ga4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N58NXM6F92"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-N58NXM6F92', { anonymize_ip: true });
+</script><!-- /cms:ga4 -->
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/">
+      <img src="images/logo.svg" alt="caselabnow logo" class="logo" width="38" height="38">
+      <span class="brand-name">case<em>labnow</em></span>
+    </a>
+<nav class="cn-nv" aria-label="Main menu">
+      <ul class="cn-nvlinks"><li><a href="/">Case Converter</a></li><li><a href="/articles">Guides</a></li><li><a href="/about-us">About</a></li></ul>
+      <button class="cn-tog" id="cn-tog" aria-label="Toggle menu" aria-expanded="false" aria-controls="cn-drop"><span></span><span></span></button>
+      <div class="cn-drop" id="cn-drop">
+        <a href="/">Case Converter</a>
+        <a href="/articles">Guides</a>
+        <a href="/about-us">About</a>
+      </div>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">&#9681;</button>
+  </div>
+</header>
+
+<section class="tool-hero">
+  <div class="wrap">
+    <p class="eyebrow">Case Converter &middot; Text in, text fixed</p>
+    <h1>Change the case. Keep the words.</h1>
+    <p class="lede">Paste any English text and flip it to UPPERCASE, lowercase, Title Case or Sentence Case — instantly, with punctuation, spacing and layout left exactly where they are.</p>
+  </div>
+
+  <div class="wrap calc-grid">
+    <div class="panel stage">
+      <div class="field-label" for="input">Your text
+        <span class="mode-tag" id="mode-tag">UPPERCASE</span>
+      </div>
+      <textarea id="input" class="editor" spellcheck="false" placeholder="Paste or type text here&#8230;"></textarea>
+      <div class="mode-grid" role="radiogroup" aria-label="Case conversion mode">
+        <input type="radio" id="m-up" name="mode" value="upper" checked><label for="m-up">UPPERCASE</label>
+        <input type="radio" id="m-low" name="mode" value="lower"><label for="m-low">lowercase</label>
+        <input type="radio" id="m-title" name="mode" value="title"><label for="m-title">Title Case</label>
+        <input type="radio" id="m-sentence" name="mode" value="sentence"><label for="m-sentence">Sentence case</label>
+      </div>
+      <div class="row-actions">
+        <button class="btn ghost" id="swap-btn" type="button">Swap filled</button>
+        <button class="btn ghost" id="clear-btn" type="button">Clear</button>
+      </div>
+    </div>
+
+    <div class="panel results" aria-live="polite">
+      <div class="results-title"><h2>Result</h2><button class="btn small" id="copy-btn" type="button">Copy</button></div>
+      <div id="output" class="output" tabindex="0" aria-label="Converted text"></div>
+      <div class="totals" id="totals">
+        <div class="total-item"><span>Characters</span><b id="t-chars">0</b></div>
+        <div class="total-item"><span>Words</span><b id="t-words">0</b></div>
+        <div class="total-item"><span>Lines</span><b id="t-lines">0</b></div>
+        <div class="total-item"><span>No-space</span><b id="t-nospace">0</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="page">
+  <div class="wrap steps-wrap">
+    <h2>How it works</h2>
+    <ol class="howlist grey">
+      <li><b>Paste your text.</b> Drop in a sentence, an essay, a headline list or a whole document.</li>
+      <li><b>Pick a case.</b> Upper, lower, Title (every word) or Sentence (every sentence).</li>
+      <li><b>See it instantly.</b> The result updates as you type — no button to press, nothing to wait for.</li>
+      <li><b>Keep or keep clean.</b> Extra spaces are tidied so the output is uniform, then copy it in one tap.</li>
+    </ol>
+  </div>
+</main>
+
+<!-- FAQ -->
+  
+    <!-- cms:guide-block 用途解释+使用步骤 -->
+    <section class="guide-block" aria-label="About Case Converter and how to use it">
+      <h2>Fixing inconsistent capitalization without retyping</h2>
+<p>Pasting text from different sources often leaves you with a messy mix of ALL CAPS headings, lowercase sentences, and random Title Case fragments. This converter normalizes everything in one pass so you can ship clean copy into documents, emails, or code. Writers, developers, and data entry teams use it to reformat imported CSV fields, correct shift-key mistakes, and prepare consistent UI labels. Four modes cover the common formatting standards without manual editing.</p>
+    </section>
+<section class="faq-block">
+    <h2>Frequently Asked Questions</h2>
+      <details>
+        <summary>What does the case converter do?</summary>
+        <p>It changes the capitalization of any text — UPPERCASE, lowercase, Title Case or Sentence Case — while leaving your punctuation, spacing and line breaks exactly as they were.</p>
+      </details>
+      <details>
+        <summary>Which case styles can I convert to?</summary>
+        <p>Four: UPPERCASE, lowercase, Title Case (every major word capitalized) and Sentence case (only the first word of each sentence).</p>
+      </details>
+      <details>
+        <summary>Will it keep my line breaks and punctuation?</summary>
+        <p>Yes. Only the letter casing changes. Commas, punctuation, paragraph breaks and the original layout are preserved, so the converted text can be pasted straight back into your document.</p>
+      </details>
+      <details>
+        <summary>Is the case converter free and private?</summary>
+        <p>It is completely free with no sign-up, and all conversion happens inside your browser — the text you paste is never uploaded or stored.</p>
+      </details>
+  </section>
+
+<!-- CONVERTER-HUBS-START -->
+    <section class="content-section">
+      <div class="inner">
+        <h2>See one string in all four cases</h2>
+        <p>Every page takes a single string and shows what UPPERCASE, lowercase, Title Case and Sentence case each return, letter for letter, so nothing changes behind your back.</p>
+        <div class="cn-rel">
+          <a href="/case/all">All case examples</a>
+          <a href="/case/save-changes">&quot;save changes&quot;</a>
+          <a href="/case/user-profile">&quot;user profile&quot;</a>
+          <a href="/case/add-to-cart">&quot;add to cart&quot;</a>
+          <a href="/case/frequently-asked-questions">&quot;frequently asked questions&quot;</a>
+          <a href="/case/terms-of-service">&quot;terms of service&quot;</a>
+        </div>
+      </div>
+    </section>
+    <!-- CONVERTER-HUBS-END -->
+
+    <!-- ARTICLES-LIST-START -->
+    <section class="content-section">
+      <div class="inner">
+        <h2>Latest Articles</h2>
+        <div class="article-list">
+          <a href="how-to-convert-csv-headers-to-snake-case-without-altering-your-data-rows">
+            <div class="article-title">How to Convert CSV Headers to snake_case Without Altering Your Data Rows</div>
+            <div class="article-desc">Let's say you just exported a 50,000-row customer list from Salesforce. The headers look like this: &quot;First Name&quot;, &quot;Last Name&quot;, &quot;Email Address&quot;, &quot;Company Name&quot;, &quot;Annual Revenue&quot;.</div>
+          </a>
+          <a href="built-in-javascript-camelcase-to-kebab-case-why-native-methods-fail-and-a-free-tool-works">
+            <div class="article-title">Built-in JavaScript camelCase to kebab-case: Why Native Methods Fail and a Free Tool Works</div>
+            <div class="article-desc">Here's something I see almost every week in design system repositories: a developer reaches for a conversion, types something like myVarName.toKebabCase() into their editor, watches the autocomplete…</div>
+          </a>
+          <a href="convert-json-keys-to-camelcase-in-javascript-skip-the-custom-function-and-use-this-instant-tool">
+            <div class="article-title">Convert JSON Keys to camelCase in JavaScript: Skip the Custom Function and Use This Instant Tool</div>
+            <div class="article-desc">How many times have you written the same recursive function to transform API response keys from snake_case to camelCase — only to watch it break the moment a nested array shows up?</div>
+          </a>
+          <a href="does-uppercase-conversion-preserve-paragraph-breaks-a-formatting-tool-stress-test">
+            <div class="article-title">Does Uppercase Conversion Preserve Paragraph Breaks? A Formatting Tool Stress Test</div>
+            <div class="article-desc">You have spent eleven months writing an 85,000-word novel. Forty-seven chapters, each carefully structured with dialogue, description, and those crucial blank lines between paragraphs that give readers room to breathe.</div>
+          </a>
+          <a href="how-to-format-pdf-text-into-blog-post-headings-without-altering-the-original-words">
+            <div class="article-title">How to Format PDF Text into Blog Post Headings Without Altering the Original Words</div>
+            <div class="article-desc">Most bloggers who repurpose PDF content into posts do something that sounds perfectly reasonable but wastes hours: they open the PDF, read a heading, switch to their blog editor, and retype it from scratch.</div>
+          </a>
+          <a href="pdf-text-cleanup-remove-weird-line-breaks-and-extra-spaces-before-converting-to-title-case">
+            <div class="article-title">PDF Text Cleanup: Remove Weird Line Breaks and Extra Spaces Before Converting to Title Case</div>
+            <div class="article-desc">The Friday Night Reference List Nightmare It is 11 p.m. on a Friday. Your thesis draft is due Monday.</div>
+          </a>
+          <a href="sentence-case-vs-title-case-for-blog-formatting-which-actually-improves-seo-ctr-">
+            <div class="article-title">Sentence Case vs Title Case for Blog Formatting: Which Actually Improves SEO CTR?</div>
+            <div class="article-desc">Headline case is a 9.4% CTR decision — not a style preference Back in 2022, a headline test run by the content team at Grow and Convert across 120 blog posts surfaced a number that still surprises…</div>
+          </a>
+          <a href="convert-json-object-keys-to-snake-case-instantly-with-no-sign-up-required">
+            <div class="article-title">Convert JSON Object Keys to Snake_case Instantly with No Sign-up Required</div>
+            <div class="article-desc">Quick tip before we dive in: if you're staring at a JSON payload right now with keys like firstName , lastName , and zipCode , just paste it into the converter tool on this page, click the convert…</div>
+          </a>
+          <a href="how-to-fix-over-capitalized-text-in-fiction-writing-using-a-free-text-utility">
+            <div class="article-title">How to Fix Over-capitalized Text in Fiction Writing Using a Free Text Utility</div>
+            <div class="article-desc">Picture this. You've spent three months drafting an 87,000-word fantasy novel. You wrote during lunch breaks, you wrote at midnight, you wrote in the car while waiting for your kid's soccer practice to end.</div>
+          </a>
+          <a href="why-sentence-case-is-better-for-youtube-video-descriptions-than-title-case">
+            <div class="article-title">Why Sentence Case Is Better for Youtube Video Descriptions than Title Case</div>
+            <div class="article-desc">Have you ever uploaded a tutorial video, carefully written out your description with every major word capitalized like a book cover, and then wondered why your click-through rate stays flat even though your thumbnail looks great?</div>
+          </a>
+          <a href="how-to-bulk-convert-csv-column-headers-to-uppercase-without-excel-formulas">
+            <div class="article-title">How to Bulk Convert CSV Column Headers to Uppercase Without Excel Formulas</div>
+            <div class="article-desc">How do you fix 38 messy column headers before your import tool rejects the file again — without writing a single Excel formula?</div>
+          </a>
+          <a href="apa-vs-chicago-title-case-rules-for-capitalizing-hyphenated-words-in-academic-papers">
+            <div class="article-title">Apa Vs Chicago Title Case Rules for Capitalizing Hyphenated Words in Academic Papers</div>
+            <div class="article-desc">You just spent three hours polishing your research paper. Your citations are flawless. Your abstract is tight.</div>
+          </a>
+          <a href="instantly-change-accidentally-typed-all-caps-passwords-to-lowercase-safely">
+            <div class="article-title">Lowercase All Caps Passwords Safely: 3 Steps, Zero Leaks</div>
+            <div class="article-desc">Typed all caps passwords by mistake? Instantly change them to lowercase safely via our tested 3-step case converter. 0 server leaks guaranteed. Read the guide!</div>
+          </a>
+          <a href="does-converting-blog-post-titles-to-title-case-improve-seo-click-through-rates">
+            <div class="article-title">Title Case SEO 2026: 3 CTR Mistakes We Fixed</div>
+            <div class="article-desc">Does converting blog post titles to title case improve SEO click-through rates? See evidence-backed fixes for common CTR mistakes. Read our 2026 case study.</div>
+          </a>
+          <a href="how-to-convert-camelcase-to-kebab-case-for-css-classes-without-using-regex">
+            <div class="article-title">CamelCase Kebab-Case CSS: Skip Regex, Fix Mistakes</div>
+            <div class="article-desc">Struggling to convert camelCase to kebab-case CSS classes without regex? Let's break down the logic, expose common mistakes, and fix them together. Read now!</div>
+          </a>
+          <a href="how-to-instantly-convert-all-caps-to-ap-style-title-case-for-blog-articles-without-breaking-proper-nouns">
+            <div class="article-title">How to instantly convert all caps to AP style title case for blog articles without breaking proper nouns</div>
+            <div class="article-desc">I've been editing blog submissions for over nine years. Last Tuesday alone, I processed 34 contributor drafts.</div>
+          </a>
+          <a href="how-to-quickly-change-variable-names-to-snake-case-for-coding-using-a-free-online-text-transformation-tool">
+            <div class="article-title">Snake_case Converter: Fix Naming Mistakes In 5 Minutes</div>
+            <div class="article-desc">Stop making manual variable naming errors. Learn the underlying logic to convert text to snake_case instantly via our free online text tool. Try it right now!</div>
+          </a>
+          <a href="how-to-transform-messy-copied-pdf-text-into-clean-title-case-for-blog-formatting">
+            <div class="article-title">PDF Text Title Case: Clean 1,200 Messy Lines Instantly</div>
+            <div class="article-desc">Transform messy copied PDF text into clean title case for blog formatting. See how we parsed 1,200 lines instantly. Try our case converter tool right now!</div>
+          </a>
+          <a href="difference-between-title-case-and-sentence-case-for-seo-blog-articles-and-which-to-use">
+            <div class="article-title">Title Case vs Sentence Case: 2026 SEO Checklist</div>
+            <div class="article-desc">Title Case vs Sentence Case? Run our 2026 step-by-step checklist to format SEO blog articles perfectly. Convert your text easily and boost traffic today!</div>
+          </a>
+          <a href="how-to-bulk-convert-youtube-video-descriptions-to-sentence-case-without-manual-editing">
+            <div class="article-title">How to bulk convert YouTube video descriptions to sentence case without manual editing</div>
+            <div class="article-desc">I ran a split test across two identical YouTube channels last quarter. Same niche, same upload cadence, same thumbnail style. The only variable? Description formatting.</div>
+          </a>
+          <a href="does-the-instant-text-case-changer-preserve-paragraph-breaks-when-converting-to-uppercase">
+            <div class="article-title">Instant Text Case Changer: Tool vs. Sloppy Uppercase 2026</div>
+            <div class="article-desc">Stop losing paragraph breaks! See how an instant text case changer beats manual uppercase typing in 2026. Keep your formatting perfectly intact. Try it today!</div>
+          </a>
+          <a href="how-to-format-apa-essay-titles-using-an-instant-sentence-case-converter-for-students">
+            <div class="article-title">APA Essay Titles: Sentence Case Converter Workflow (5 Min)</div>
+            <div class="article-desc">Format APA essay titles instantly. Our sentence case converter offers an evidence-led workflow ensuring precise academic compliance. Run the checklist now.</div>
+          </a>
+          <a href="best-way-to-convert-json-keys-to-camelcase-instantly-without-writing-regex-for-developers">
+            <div class="article-title">3 Regex Traps Breaking JSON Keys camelCase Conversion</div>
+            <div class="article-desc">Stop writing fragile regex. Avoid common pitfalls developers face converting JSON keys to camelCase and fix them instantly. Convert your data securely today!</div>
+          </a>
+          <a href="how-to-fix-accidentally-triggered-caps-lock-text-using-a-no-sign-up-lowercase-converter">
+            <div class="article-title">How to fix accidentally triggered caps lock text using a no sign-up lowercase converter</div>
+            <div class="article-desc">That number comes from a 2023 workplace productivity survey, and it's the reason I built a no sign-up lowercase converter into my team's internal toolkit last quarter. Six and a half hours.</div>
+          </a>
+          <a href="why-does-my-title-case-converter-capitalize-prepositions-and-how-to-format-ap-style-headlines-correctly">
+            <div class="article-title">Title Case Converter: 3 Steps Fixing AP Style Prepositions</div>
+            <div class="article-desc">Is your title case converter capitalizing short prepositions? Learn why this happens and follow 3 simple steps to format AP style headlines correctly today.</div>
+          </a>
+          <a href="how-to-instantly-convert-all-caps-csv-headers-to-lowercase-with-underscores-using-a-free-text-utility">
+            <div class="article-title">CSV Header Case Converter 2026: Fix 50 Ugly Columns</div>
+            <div class="article-desc">Stop manually fixing 50 ALL-CAPS CSV headers! Our free case converter instantly turns FIRST_NAME into first_name, dodging common import pitfalls. Convert now!</div>
+          </a>
+          <a href="how-to-instantly-convert-all-caps-text-to-sentence-case-for-blog-articles-without-signing-up">
+            <div class="article-title">Convert All Caps 2026: I Saved Screaming Drafts</div>
+            <div class="article-desc">I once ruined a draft with stuck Caps Lock. See how to instantly convert all caps text to sentence case without signing up. Fix your screaming blog text now!</div>
+          </a>
+          <a href="how-to-format-apa-7th-edition-title-case-for-essay-headers-using-an-instant-text-converter">
+            <div class="article-title">APA 7 Title Case: Fixing My Midnight Essay Headers</div>
+            <div class="article-desc">Staring down a 2 AM deadline, my essay headers were a mess. An instant APA 7th edition title case converter saved my grade. Fix yours in seconds—try it now!</div>
+          </a>
+          <a href="how-to-convert-all-caps-text-to-apa-title-case-for-academic-essays-without-capitalizing-prepositions-using-a-free-no-sign-up-tool">
+            <div class="article-title">APA Title Case: Stop Capitalizing Prepositions</div>
+            <div class="article-desc">Convert all caps to APA title case without capitalizing prepositions. Free, no sign-up tool for academic essays. Try it now and format your paper correctly.</div>
+          </a>
+          <a href="how-to-instantly-convert-all-caps-text-to-sentence-case-for-apa-citations-without-signing-up">
+            <div class="article-title">How to Instantly Convert All Caps Text to Sentence Case for Apa Citations Without Signing Up</div>
+            <div class="article-desc">Consider these two references side by side. The first one came straight from a university database export: SMITH, J. A., JOHNSON, M. L. (2023).</div>
+          </a>
+        </div>
+        <p style="margin-top:18px;text-align:center;"><a href="articles" style="color:#2563eb;font-weight:600;text-decoration:none;">View All Articles &rarr;</a></p>
+      </div>
+    </section>
+    <!-- ARTICLES-LIST-END -->
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <p class="foot-brand">caselabnow — the case converter</p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="privacy-policy">Privacy</a>
+        <a href="privacy-policy" data-cookie-settings>Cookie Settings</a></li>
+        <li><a href="terms-of-service">Terms</a></li>
+        <li><a href="disclaimer">Disclaimer</a></li>
+        <li><a href="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="foot-legal">© <span id="yr">2026</span> caselabnow. Every letter, in its place.</div>
+</footer>
+
+<script src="js/app.js?v=9"></script>
+<!-- cms:consent -->
+<div class="cookie-banner" role="dialog" aria-modal="false" aria-label="Cookie consent">
+  <div class="cookie-card">
+    <p class="cookie-text">We use strictly necessary cookies to run the site. With your consent, we and third parties such as Google AdSense may also use cookies to analyze traffic and show you relevant ads. You can accept all, decline all, or set your own preferences. See our <a href="/privacy-policy">Privacy Policy</a>.</p>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-btn cookie-btn-decline" data-consent-decline>Decline all</button>
+      <button type="button" class="cookie-btn cookie-btn-accept" data-consent-accept>Accept all</button>
+      <button type="button" class="cookie-btn cookie-btn-settings" data-consent-settings>Cookie settings</button>
+    </div>
+    <div class="cookie-prefs">
+      <div class="cookie-pref-row">
+        <div><strong>Strictly necessary</strong><span>Required for the site to work. Always on.</span></div>
+        <input type="checkbox" checked disabled aria-label="Strictly necessary cookies">
+      </div>
+      <div class="cookie-pref-row">
+        <div><strong>Preferences</strong><span>Remembers your choices, such as theme and recent inputs.</span></div>
+        <input type="checkbox" data-consent-pref-preferences aria-label="Preference cookies">
+      </div>
+      <div class="cookie-pref-row">
+        <div><strong>Advertising</strong><span>Used by us and partners such as Google to deliver relevant ads.</span></div>
+        <input type="checkbox" data-consent-pref-ads aria-label="Advertising cookies">
+      </div>
+      <div class="cookie-actions">
+        <button type="button" class="cookie-btn cookie-btn-accept" data-consent-save>Save my choices</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="/js/consent.js?v=1" defer></script>
+<!-- /cms:consent -->
+</body>
+</html>
